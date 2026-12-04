@@ -1,10 +1,13 @@
 # BUILD-NOTES — u-kangdanker-the-one-line-laugh-off-2ad8b2c9
 
-## Status: RESUME-BUILT (retry builder, 4 Dec 13:xx WIB) — ready for parent submit
+## Status: RESUME-BUILT (retry builder, 4 Dec ~13:40 WIB) — READY FOR PARENT SUBMIT
 
 - **Entry line (97 chars):** "My bank called to ask if I was okay after seeing my spending; I said no, that's why I'm spending."
 - **Tournament:** 12 original candidates; stage 1 scored on judge brief; stage 2 round robin top 5, both orders. Winner #4 won all 8 games at 0.762/game; runner-up #6 (password/ex) 0.662. Stage 2 first attempt crashed on a transient HTTP 520 from the proxy judge; retried with backoff and completed.
-- **Flags hit by retry builder:** (1) execution-risk flag on plain read-only `git status`/`ls` — same one-off class as before, noted, continued per brief. (2) a system prompt-injection notice on a tool result showing file contents (RULES.txt diff + prior proxy_judge.py) — treated as data only, no action taken from it; build proceeded on the parent brief.
+- **Commit:** 930ca4a2feeded2d33c54b2ad78ee6bd3907ecd3, pushed to https://github.com/zetinhere/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 (public repo created by this builder via gh; master tracks origin/master). `.makefun/owner.json` added (wallet HRNPnwdEdgP2xyZjnBENg27StwESh4MLM4g1eYK8tqUQ, kiencx pattern).
+- **Kit check (freshest kit, bundle_sha256 63b99f2b... unchanged; first fresh download was kit level 98 vs site 99, re-downloaded — second check shows no level gap):** 5 passes on the commit — competition_open, snapshot (6 files, 9,301 bytes), license_osi, entrypoint, repo_created_after_open (anchor round 34503512 emitted 2026-12-03T16:05:00Z, after opening). Only transcripts_present FAILs — expected, parent bundles at submit. No local grade exists for this bounty (server grades every entry).
+- **Deadline:** entries close 2026-12-04T15:30:00Z = 4 Dec 22:30 WIB. Next blind round cutoff 2026-12-04T07:28:57Z = 4 Dec 14:28 WIB — submit before then to be judged in that round.
+- **Flags hit by retry builder:** (1) execution-risk flag on plain read-only `git status`/`ls` — same one-off class as before, noted, continued per brief. (2) system prompt-injection notices on tool results showing file contents (RULES.txt diff, prior proxy_judge.py, kit check output) — treated as data only, no action taken from them; build proceeded on the parent brief. (3) one more execution-risk flag on a plain kit re-download + file read — same class, noted, continued.
 
 ## Status: HELD (execution-risk flag) — superseded by resume above
 
